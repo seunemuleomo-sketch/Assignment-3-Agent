@@ -1,0 +1,25 @@
+{
+  "sale_date": "2025-01-02",
+  "raw_pluto_record": {
+    "zipcode": 11354,
+    "bldgclass": "A2",
+    "lotarea": 5050,
+    "bldgarea": 1293,
+    "numfloors": 1.5,
+    "unitsres": 1,
+    "yearbuilt": 1950
+  },
+  "features": {
+    "ZipCode": "11354",
+    "BldgClass": "A2",
+    "LotArea": 5050.0,
+    "BldgArea": 1293.0,
+    "NumFloors": 1.5,
+    "UnitsRes": 1.0,
+    "BuildingAge": 75
+  },
+  "prediction": {
+    "probability_above_median": 0.37526682379050164,
+    "predicted_class_at_0_5": 0
+  }
+}

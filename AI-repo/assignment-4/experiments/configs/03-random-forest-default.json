@@ -1,0 +1,13 @@
+{
+  "name": "random-forest-default",
+  "family": "random_forest",
+  "role": "comparison",
+  "expectation": "Nonlinear tree splits should improve Brier score over the prior-only baseline.",
+  "parameters": {
+    "n_estimators": 150,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "log1p_lot_area": false
+}

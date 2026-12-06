@@ -1,0 +1,70 @@
+{
+  "config": {
+    "name": "random-forest-default",
+    "family": "random_forest",
+    "role": "comparison",
+    "expectation": "Nonlinear tree splits should improve Brier score over the prior-only baseline.",
+    "parameters": {
+      "n_estimators": 150,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt"
+    },
+    "log1p_lot_area": false
+  },
+  "config_file": "03-random-forest-default.json",
+  "folds": [
+    {
+      "fold": 1,
+      "validation_month": 2,
+      "training_rows": 641,
+      "validation_rows": 591,
+      "training_positive_share_pct": 52.9,
+      "validation_positive_share_pct": 51.1,
+      "brier_score": 0.21042526127739083,
+      "tuning": null
+    },
+    {
+      "fold": 2,
+      "validation_month": 3,
+      "training_rows": 1232,
+      "validation_rows": 586,
+      "training_positive_share_pct": 52.0,
+      "validation_positive_share_pct": 55.6,
+      "brier_score": 0.20111049797308167,
+      "tuning": null
+    },
+    {
+      "fold": 3,
+      "validation_month": 4,
+      "training_rows": 1818,
+      "validation_rows": 629,
+      "training_positive_share_pct": 53.2,
+      "validation_positive_share_pct": 55.2,
+      "brier_score": 0.20291240599744206,
+      "tuning": null
+    },
+    {
+      "fold": 4,
+      "validation_month": 5,
+      "training_rows": 2447,
+      "validation_rows": 662,
+      "training_positive_share_pct": 53.7,
+      "validation_positive_share_pct": 54.8,
+      "brier_score": 0.1948464274125751,
+      "tuning": null
+    },
+    {
+      "fold": 5,
+      "validation_month": 6,
+      "training_rows": 3109,
+      "validation_rows": 637,
+      "training_positive_share_pct": 53.9,
+      "validation_positive_share_pct": 54.9,
+      "brier_score": 0.21076869939384807,
+      "tuning": null
+    }
+  ],
+  "mean_cv_brier_score": 0.20401265841086755,
+  "std_cv_brier_score": 0.006006970061210736
+}

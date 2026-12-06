@@ -1,0 +1,40 @@
+{
+  "selected_config": "random-forest-randomized",
+  "selection_metric": "mean monthly expanding-window development Brier score",
+  "selection_brier_score": 0.1978971450229041,
+  "final_tuning": {
+    "parameters": {
+      "model__n_estimators": 100,
+      "model__min_samples_leaf": 1,
+      "model__max_features": "sqrt",
+      "model__max_depth": 20
+    },
+    "inner_cv_brier_score": 0.19543613370250112
+  },
+  "holdout": {
+    "period": "2025-07 through 2025-12",
+    "rows": 4141,
+    "positive_share_pct": 53.0,
+    "brier_score": 0.19321932136258038
+  },
+  "feature_drift_psi": {
+    "LotArea": {
+      "psi": 0.0041492169097923715,
+      "reference_missing_pct": 0.0,
+      "comparison_missing_pct": 0.0
+    },
+    "BldgArea": {
+      "psi": 0.005356502449666698,
+      "reference_missing_pct": 0.0,
+      "comparison_missing_pct": 0.0
+    },
+    "BuildingAge": {
+      "psi": 0.005727978107245743,
+      "reference_missing_pct": 0.45,
+      "comparison_missing_pct": 0.43
+    }
+  },
+  "model_artifact": "C:\\Users\\Oluwaseun Emuleomo\\.copilot\\repos\\copilot-worktrees\\Assignment-3-Agent\\seunemuleomo-sketch-special-waffle\\AI-repo\\assignment-4\\artifacts\\selected_model.joblib",
+  "metadata_artifact": "C:\\Users\\Oluwaseun Emuleomo\\.copilot\\repos\\copilot-worktrees\\Assignment-3-Agent\\seunemuleomo-sketch-special-waffle\\AI-repo\\assignment-4\\artifacts\\metadata.json",
+  "example_artifact": "C:\\Users\\Oluwaseun Emuleomo\\.copilot\\repos\\copilot-worktrees\\Assignment-3-Agent\\seunemuleomo-sketch-special-waffle\\AI-repo\\assignment-4\\artifacts\\example_prediction.json"
+}
