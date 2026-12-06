@@ -1,0 +1,64 @@
+{
+  "config": {
+    "name": "dummy-prior",
+    "family": "dummy_prior",
+    "role": "benchmark",
+    "expectation": "This prior-only probability baseline should be outperformed by a useful feature-based model.",
+    "parameters": {}
+  },
+  "config_file": "00-dummy-prior.json",
+  "folds": [
+    {
+      "fold": 1,
+      "validation_month": 2,
+      "training_rows": 641,
+      "validation_rows": 591,
+      "training_positive_share_pct": 52.9,
+      "validation_positive_share_pct": 51.1,
+      "brier_score": 0.25019811850703155,
+      "tuning": null
+    },
+    {
+      "fold": 2,
+      "validation_month": 3,
+      "training_rows": 1232,
+      "validation_rows": 586,
+      "training_positive_share_pct": 52.0,
+      "validation_positive_share_pct": 55.6,
+      "brier_score": 0.2481263031948881,
+      "tuning": null
+    },
+    {
+      "fold": 3,
+      "validation_month": 4,
+      "training_rows": 1818,
+      "validation_rows": 629,
+      "training_positive_share_pct": 53.2,
+      "validation_positive_share_pct": 55.2,
+      "brier_score": 0.24772098148458793,
+      "tuning": null
+    },
+    {
+      "fold": 4,
+      "validation_month": 5,
+      "training_rows": 2447,
+      "validation_rows": 662,
+      "training_positive_share_pct": 53.7,
+      "validation_positive_share_pct": 54.8,
+      "brier_score": 0.24779232239827811,
+      "tuning": null
+    },
+    {
+      "fold": 5,
+      "validation_month": 6,
+      "training_rows": 3109,
+      "validation_rows": 637,
+      "training_positive_share_pct": 53.9,
+      "validation_positive_share_pct": 54.9,
+      "brier_score": 0.24765562179285763,
+      "tuning": null
+    }
+  ],
+  "mean_cv_brier_score": 0.24829866947552864,
+  "std_cv_brier_score": 0.0009634560558411598
+}

@@ -1,0 +1,130 @@
+{
+  "config": {
+    "name": "random-forest-randomized",
+    "family": "random_forest",
+    "role": "comparison",
+    "expectation": "A small search over tree depth, leaf size, and feature subsampling may improve Brier score over the default Random Forest.",
+    "parameters": {
+      "random_state": 42
+    },
+    "log1p_lot_area": false,
+    "search": {
+      "n_iter": 2,
+      "cv_splits": 2,
+      "param_distributions": {
+        "model__n_estimators": [
+          100,
+          150
+        ],
+        "model__max_depth": [
+          null,
+          10,
+          20
+        ],
+        "model__min_samples_leaf": [
+          1,
+          2
+        ],
+        "model__max_features": [
+          "sqrt",
+          0.5
+        ]
+      }
+    }
+  },
+  "config_file": "04-random-forest-randomized.json",
+  "folds": [
+    {
+      "fold": 1,
+      "validation_month": 2,
+      "training_rows": 641,
+      "validation_rows": 591,
+      "training_positive_share_pct": 52.9,
+      "validation_positive_share_pct": 51.1,
+      "brier_score": 0.20387276446927685,
+      "tuning": {
+        "parameters": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 1,
+          "model__max_features": "sqrt",
+          "model__max_depth": 10
+        },
+        "inner_cv_brier_score": 0.21856398634756352
+      }
+    },
+    {
+      "fold": 2,
+      "validation_month": 3,
+      "training_rows": 1232,
+      "validation_rows": 586,
+      "training_positive_share_pct": 52.0,
+      "validation_positive_share_pct": 55.6,
+      "brier_score": 0.19922266212178327,
+      "tuning": {
+        "parameters": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 1,
+          "model__max_features": "sqrt",
+          "model__max_depth": 10
+        },
+        "inner_cv_brier_score": 0.2120596789884855
+      }
+    },
+    {
+      "fold": 3,
+      "validation_month": 4,
+      "training_rows": 1818,
+      "validation_rows": 629,
+      "training_positive_share_pct": 53.2,
+      "validation_positive_share_pct": 55.2,
+      "brier_score": 0.19591124659967918,
+      "tuning": {
+        "parameters": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 1,
+          "model__max_features": "sqrt",
+          "model__max_depth": 10
+        },
+        "inner_cv_brier_score": 0.20399300758950328
+      }
+    },
+    {
+      "fold": 4,
+      "validation_month": 5,
+      "training_rows": 2447,
+      "validation_rows": 662,
+      "training_positive_share_pct": 53.7,
+      "validation_positive_share_pct": 54.8,
+      "brier_score": 0.19286196223099528,
+      "tuning": {
+        "parameters": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 1,
+          "model__max_features": "sqrt",
+          "model__max_depth": 10
+        },
+        "inner_cv_brier_score": 0.20203981744871985
+      }
+    },
+    {
+      "fold": 5,
+      "validation_month": 6,
+      "training_rows": 3109,
+      "validation_rows": 637,
+      "training_positive_share_pct": 53.9,
+      "validation_positive_share_pct": 54.9,
+      "brier_score": 0.1976170896927859,
+      "tuning": {
+        "parameters": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 1,
+          "model__max_features": "sqrt",
+          "model__max_depth": 20
+        },
+        "inner_cv_brier_score": 0.19666241049055538
+      }
+    }
+  ],
+  "mean_cv_brier_score": 0.1978971450229041,
+  "std_cv_brier_score": 0.0036562361146544905
+}

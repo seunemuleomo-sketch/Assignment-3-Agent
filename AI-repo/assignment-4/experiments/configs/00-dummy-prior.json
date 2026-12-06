@@ -1,0 +1,7 @@
+{
+  "name": "dummy-prior",
+  "family": "dummy_prior",
+  "role": "benchmark",
+  "expectation": "This prior-only probability baseline should be outperformed by a useful feature-based model.",
+  "parameters": {}
+}

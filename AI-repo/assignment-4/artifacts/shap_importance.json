@@ -1,0 +1,145 @@
+{
+  "method": "TreeExplainer",
+  "class_explained": 1,
+  "rows_explained": 500,
+  "background_rows": 100,
+  "top_encoded_features": [
+    {
+      "feature": "numeric__BldgArea",
+      "mean_absolute_shap": 0.10318331364351327,
+      "mean_signed_shap": -0.011456726582558327
+    },
+    {
+      "feature": "numeric__LotArea",
+      "mean_absolute_shap": 0.07433675734213759,
+      "mean_signed_shap": 0.0021621600609264984
+    },
+    {
+      "feature": "numeric__UnitsRes",
+      "mean_absolute_shap": 0.03581283424549008,
+      "mean_signed_shap": -0.001681225377478167
+    },
+    {
+      "feature": "categorical__BldgClass_A5",
+      "mean_absolute_shap": 0.019306618126394254,
+      "mean_signed_shap": -0.0028795210214950795
+    },
+    {
+      "feature": "numeric__BuildingAge",
+      "mean_absolute_shap": 0.01911014474350578,
+      "mean_signed_shap": 0.0012524814997327551
+    },
+    {
+      "feature": "numeric__NumFloors",
+      "mean_absolute_shap": 0.01654555673133761,
+      "mean_signed_shap": -0.0001225539214095579
+    },
+    {
+      "feature": "categorical__BldgClass_A1",
+      "mean_absolute_shap": 0.008198814163920687,
+      "mean_signed_shap": 0.0002718679248431078
+    },
+    {
+      "feature": "categorical__BldgClass_B1",
+      "mean_absolute_shap": 0.00569931581689107,
+      "mean_signed_shap": -0.0014096846042602783
+    },
+    {
+      "feature": "categorical__ZipCode_11368",
+      "mean_absolute_shap": 0.0043967814769402145,
+      "mean_signed_shap": 0.002144023759958027
+    },
+    {
+      "feature": "categorical__BldgClass_B2",
+      "mean_absolute_shap": 0.00386094079677614,
+      "mean_signed_shap": 0.0005321724999690742
+    },
+    {
+      "feature": "categorical__BldgClass_B3",
+      "mean_absolute_shap": 0.0036902536348782816,
+      "mean_signed_shap": -1.942599335779116e-07
+    },
+    {
+      "feature": "categorical__BldgClass_C0",
+      "mean_absolute_shap": 0.003562292947888572,
+      "mean_signed_shap": 0.000643977839637182
+    },
+    {
+      "feature": "categorical__ZipCode_11357",
+      "mean_absolute_shap": 0.00341889277031592,
+      "mean_signed_shap": 0.00016162018101597376
+    },
+    {
+      "feature": "categorical__ZipCode_11434",
+      "mean_absolute_shap": 0.0033511260134442456,
+      "mean_signed_shap": -0.001364996165222583
+    },
+    {
+      "feature": "categorical__BldgClass_V0",
+      "mean_absolute_shap": 0.0030488700082089053,
+      "mean_signed_shap": -0.0007535248372645583
+    },
+    {
+      "feature": "categorical__ZipCode_11435",
+      "mean_absolute_shap": 0.002809975580293722,
+      "mean_signed_shap": -0.001742937523649616
+    },
+    {
+      "feature": "categorical__ZipCode_11379",
+      "mean_absolute_shap": 0.002744773502512617,
+      "mean_signed_shap": -0.0009891372551062523
+    },
+    {
+      "feature": "categorical__ZipCode_11436",
+      "mean_absolute_shap": 0.002505719614675563,
+      "mean_signed_shap": -0.00013065733552944945
+    },
+    {
+      "feature": "categorical__ZipCode_11373",
+      "mean_absolute_shap": 0.0025032975355518145,
+      "mean_signed_shap": -0.0005046539678423734
+    },
+    {
+      "feature": "categorical__ZipCode_11433",
+      "mean_absolute_shap": 0.002492753738051897,
+      "mean_signed_shap": 0.0021186181617223613
+    }
+  ],
+  "source_feature_importance": [
+    {
+      "feature": "BldgArea",
+      "mean_absolute_shap": 0.10318331364351327,
+      "mean_signed_shap": -0.011456726582558327
+    },
+    {
+      "feature": "LotArea",
+      "mean_absolute_shap": 0.07433675734213759,
+      "mean_signed_shap": 0.0021621600609264984
+    },
+    {
+      "feature": "ZipCode",
+      "mean_absolute_shap": 0.06848049940143411,
+      "mean_signed_shap": 0.0001433286731008105
+    },
+    {
+      "feature": "BldgClass",
+      "mean_absolute_shap": 0.05793583114856979,
+      "mean_signed_shap": -0.0066452560188583944
+    },
+    {
+      "feature": "UnitsRes",
+      "mean_absolute_shap": 0.03581283424549008,
+      "mean_signed_shap": -0.001681225377478167
+    },
+    {
+      "feature": "BuildingAge",
+      "mean_absolute_shap": 0.01911014474350578,
+      "mean_signed_shap": 0.0012524814997327551
+    },
+    {
+      "feature": "NumFloors",
+      "mean_absolute_shap": 0.01654555673133761,
+      "mean_signed_shap": -0.0001225539214095579
+    }
+  ]
+}

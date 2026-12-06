@@ -1,0 +1,20 @@
+{
+  "name": "random-forest-randomized",
+  "family": "random_forest",
+  "role": "comparison",
+  "expectation": "A small search over tree depth, leaf size, and feature subsampling may improve Brier score over the default Random Forest.",
+  "parameters": {
+    "random_state": 42
+  },
+  "log1p_lot_area": false,
+  "search": {
+    "n_iter": 2,
+    "cv_splits": 2,
+    "param_distributions": {
+      "model__n_estimators": [100, 150],
+      "model__max_depth": [null, 10, 20],
+      "model__min_samples_leaf": [1, 2],
+      "model__max_features": ["sqrt", 0.5]
+    }
+  }
+}

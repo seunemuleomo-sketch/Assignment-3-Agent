@@ -1,0 +1,22 @@
+{
+  "model_version": "a4-1.0.0",
+  "selected_config": "random-forest-randomized",
+  "training_date_range": {
+    "start": "2025-01-02",
+    "end": "2025-06-30"
+  },
+  "pluto_version": "24v2",
+  "feature_list": [
+    "ZipCode",
+    "BldgClass",
+    "LotArea",
+    "BldgArea",
+    "NumFloors",
+    "UnitsRes",
+    "BuildingAge"
+  ],
+  "decision_threshold": null,
+  "primary_metric": "Brier score",
+  "mean_cv_brier_score": 0.1978971450229041,
+  "final_holdout_brier_score": 0.19321932136258038
+}

@@ -1,0 +1,11 @@
+{
+  "name": "logistic-regression-default",
+  "family": "logistic_regression",
+  "role": "comparison",
+  "expectation": "The interpretable linear model should improve Brier score over the prior-only baseline.",
+  "parameters": {
+    "C": 1.0,
+    "max_iter": 1000
+  },
+  "log1p_lot_area": true
+}

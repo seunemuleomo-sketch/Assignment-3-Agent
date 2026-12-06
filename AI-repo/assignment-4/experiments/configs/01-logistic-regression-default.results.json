@@ -1,0 +1,68 @@
+{
+  "config": {
+    "name": "logistic-regression-default",
+    "family": "logistic_regression",
+    "role": "comparison",
+    "expectation": "The interpretable linear model should improve Brier score over the prior-only baseline.",
+    "parameters": {
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "log1p_lot_area": true
+  },
+  "config_file": "01-logistic-regression-default.json",
+  "folds": [
+    {
+      "fold": 1,
+      "validation_month": 2,
+      "training_rows": 641,
+      "validation_rows": 591,
+      "training_positive_share_pct": 52.9,
+      "validation_positive_share_pct": 51.1,
+      "brier_score": 0.2141338792807428,
+      "tuning": null
+    },
+    {
+      "fold": 2,
+      "validation_month": 3,
+      "training_rows": 1232,
+      "validation_rows": 586,
+      "training_positive_share_pct": 52.0,
+      "validation_positive_share_pct": 55.6,
+      "brier_score": 0.20257207153277337,
+      "tuning": null
+    },
+    {
+      "fold": 3,
+      "validation_month": 4,
+      "training_rows": 1818,
+      "validation_rows": 629,
+      "training_positive_share_pct": 53.2,
+      "validation_positive_share_pct": 55.2,
+      "brier_score": 0.2059615113495772,
+      "tuning": null
+    },
+    {
+      "fold": 4,
+      "validation_month": 5,
+      "training_rows": 2447,
+      "validation_rows": 662,
+      "training_positive_share_pct": 53.7,
+      "validation_positive_share_pct": 54.8,
+      "brier_score": 0.20581991617596462,
+      "tuning": null
+    },
+    {
+      "fold": 5,
+      "validation_month": 6,
+      "training_rows": 3109,
+      "validation_rows": 637,
+      "training_positive_share_pct": 53.9,
+      "validation_positive_share_pct": 54.9,
+      "brier_score": 0.2059663167817706,
+      "tuning": null
+    }
+  ],
+  "mean_cv_brier_score": 0.20689073902416572,
+  "std_cv_brier_score": 0.0038465218523581
+}

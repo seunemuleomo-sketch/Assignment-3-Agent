@@ -1,0 +1,103 @@
+{
+  "config": {
+    "name": "logistic-regression-randomized",
+    "family": "logistic_regression",
+    "role": "comparison",
+    "expectation": "A small time-ordered search over regularization strength may improve Brier score over the default Logistic Regression.",
+    "parameters": {
+      "max_iter": 1000
+    },
+    "log1p_lot_area": true,
+    "search": {
+      "n_iter": 3,
+      "cv_splits": 2,
+      "param_distributions": {
+        "model__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      }
+    }
+  },
+  "config_file": "02-logistic-regression-randomized.json",
+  "folds": [
+    {
+      "fold": 1,
+      "validation_month": 2,
+      "training_rows": 641,
+      "validation_rows": 591,
+      "training_positive_share_pct": 52.9,
+      "validation_positive_share_pct": 51.1,
+      "brier_score": 0.21233439829264666,
+      "tuning": {
+        "parameters": {
+          "model__C": 0.1
+        },
+        "inner_cv_brier_score": 0.23101961529236342
+      }
+    },
+    {
+      "fold": 2,
+      "validation_month": 3,
+      "training_rows": 1232,
+      "validation_rows": 586,
+      "training_positive_share_pct": 52.0,
+      "validation_positive_share_pct": 55.6,
+      "brier_score": 0.20257207153277337,
+      "tuning": {
+        "parameters": {
+          "model__C": 1.0
+        },
+        "inner_cv_brier_score": 0.21967318540754105
+      }
+    },
+    {
+      "fold": 3,
+      "validation_month": 4,
+      "training_rows": 1818,
+      "validation_rows": 629,
+      "training_positive_share_pct": 53.2,
+      "validation_positive_share_pct": 55.2,
+      "brier_score": 0.2059615113495772,
+      "tuning": {
+        "parameters": {
+          "model__C": 1.0
+        },
+        "inner_cv_brier_score": 0.2084018833066961
+      }
+    },
+    {
+      "fold": 4,
+      "validation_month": 5,
+      "training_rows": 2447,
+      "validation_rows": 662,
+      "training_positive_share_pct": 53.7,
+      "validation_positive_share_pct": 54.8,
+      "brier_score": 0.20491273385828268,
+      "tuning": {
+        "parameters": {
+          "model__C": 0.1
+        },
+        "inner_cv_brier_score": 0.20997310674495068
+      }
+    },
+    {
+      "fold": 5,
+      "validation_month": 6,
+      "training_rows": 3109,
+      "validation_rows": 637,
+      "training_positive_share_pct": 53.9,
+      "validation_positive_share_pct": 54.9,
+      "brier_score": 0.2083241623081422,
+      "tuning": {
+        "parameters": {
+          "model__C": 0.1
+        },
+        "inner_cv_brier_score": 0.2078473070297836
+      }
+    }
+  ],
+  "mean_cv_brier_score": 0.20682097546828443,
+  "std_cv_brier_score": 0.00331935690103998
+}
