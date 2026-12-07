@@ -4,7 +4,7 @@ Read the student's confirmed A3 feature choices and A4 model artifact details be
 
 ## Route
 
-1. Confirm the request contract uses an address and proposed sale date, and identify the student's already-selected model and features.
+1. Before implementation, restate the requested scope and check relevant glossary terms, confirmed A3 decisions in [PROJECT.md](../PROJECT.md) and [A3 decisions](../../AI-repo/assignment-3/A3.md), and A4 model-artifact details. Ask for correction only when ambiguity changes a consequential decision or blocks the work.
 2. Implement the agreed lookup, feature-building, and FastAPI request/response flow in the Assignment 5 workspace.
 3. Verify that every feature is available or derivable at prediction time; do not use information that would only exist after the proposed sale.
 4. Run focused tests for request validation, feature construction, and the endpoint's selected output.

@@ -15,5 +15,7 @@ Choose the route that matches the requested assignment. When none is specified, 
 - Keep assignment deliverables in `../AI-repo/assignment-N/`; keep routes, reusable guidance, and source notes here.
 - Use the [assignment-domain-check skill](../.github/skills/assignment-domain-check/SKILL.md) when clarifying or updating domain terms.
 - At each route's gate, report evidence completed and anything still unverified. Never claim a test, decision, or approval without evidence.
+- Before implementation or a major draft change, briefly restate the intended scope, check the relevant glossary entries and student-confirmed decisions in [PROJECT.md](PROJECT.md) and assignment notes, and continue if aligned. Ask for correction only when ambiguity changes a consequential decision or blocks the work.
+- Before switching agents/sessions or ending a long turn, update [PROJECT.md](PROJECT.md) with progress, confirmed decisions, open decisions, and the next action.
 
-See the [human-readable harness guide](README.md) for the route map, glossary, and adaptation notes.
+See the [human-readable harness guide](README.md), current [project status](PROJECT.md), [source notes](SOURCES.md), and [glossary](GLOSSARY.md).

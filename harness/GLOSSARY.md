@@ -7,3 +7,5 @@ These terms are provisional and grounded in the [supported-track A3 specificatio
 - **Comparison sales** - Eligible sales in the same PLUTO ZIP during the comparison window; skip a target sale if there are fewer than 20.
 - **Above-median label** - `1` when the target price is above the comparison-sales median; `0` when it is equal to or below it.
 - **Prediction-time inputs** - The address and proposed sale date; selected features must exist or be derivable when those inputs are received.
+
+Use the [agent entry](AGENTS.md) and [harness guide](README.md) for workflow, [PROJECT.md](PROJECT.md) for current decisions and open questions, and [SOURCES.md](SOURCES.md) for adaptation notes.

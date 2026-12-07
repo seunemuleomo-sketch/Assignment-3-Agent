@@ -1,6 +1,6 @@
 # Source and adaptation notes
 
-This is a short record of the ideas considered for this first draft, not a submission-ready reflection.
+This is a short record of ideas considered for the harness, not a submission-ready reflection. See [agent routing](AGENTS.md), the [harness guide](README.md), [current project status](PROJECT.md), and the [glossary](GLOSSARY.md).
 
 | Reference | Adopted | Left out |
 |---|---|---|
@@ -13,3 +13,13 @@ This is a short record of the ideas considered for this first draft, not a submi
 | [GitHub Copilot skill format](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | Put the usable project skill in `.github/skills/<name>/SKILL.md` with `name` and `description` frontmatter so Copilot can discover it. | No external skill or dependency installation. |
 
 No third-party skill files or scripts were copied into the repository.
+
+## Course lecture notes
+
+The following are concise adaptations of visible AIDI 1100 lecture summaries, not copied transcripts or repository-wide policy:
+
+- [November 24, 2026](https://aidi-1100.pages.dev/nov-24/): frame, design, specify, verify understanding, then build; the summary also describes a project doc of open questions and a domain glossary. Adapted as a short living project-status note, glossary links, and an alignment check.
+- [November 26, 2026](https://aidi-1100.pages.dev/nov-26/): write a handoff document when switching agents and start a fresh session; agree on vocabulary, keep the harness light, and make agent work easy to verify. Adapted as a PROJECT.md handoff rule and an evidence-based walk-test gate.
+- [December 1, 2026](https://aidi-1100.pages.dev/dec-01/): build only the harness needed for the project; specialized agents and sub-agents keep context small; use a glossary to check alignment and steer proposals. Adapted as scoped shared guidance and focused checks.
+
+These are course-specific suggestions, not universal rules. For example, the December 1 summary presents its data-ownership statement as the instructor's view; this harness does not promote that or other lecture-specific opinions into repository policy.
